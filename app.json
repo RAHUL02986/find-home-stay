@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "StayFinder",
+    "slug": "agon-preview",
+    "version": "1.0.0",
+    "description": "Discover verified homestays, cottages and mountain stays in Dharamshala, McLeod Ganj and Himachal Pradesh.",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./public/favicon.svg",
+      "name": "StayFinder | Dharamshala & Himachal Stays",
+      "shortName": "StayFinder",
+      "lang": "en-IN",
+      "themeColor": "#E85D4A",
+      "backgroundColor": "#F7F7F7",
+      "description": "Book verified stays in Dharamshala, McLeod Ganj and across Himachal Pradesh.",
+      "display": "standalone",
+      "orientation": "portrait"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "552f0665-e30d-4f11-9ea9-97bc22a22809"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/552f0665-e30d-4f11-9ea9-97bc22a22809"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "owner": "arcadalabs",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      "expo-image",
+      "expo-secure-store",
+      "expo-status-bar"
+    ]
+  }
+}
